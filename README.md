@@ -1,2 +1,3 @@
 # recipies
-An intermediate html/css  project
+ODIN-recipies is a project that seeks to test and excercise the fundamentalsof html(linking,and page routing),also image embedding
+
