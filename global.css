@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    background-color: rgb(168, 227, 229);
+}
+
+h1{
+    justify-self: center;
+     font-family: 'Courier New', Courier, monospace;
+}
+
+
+.homelinks{
+    display: flex;
+    justify-content: space-around;
+    font-size: larger;
+}
+
+.pizza{
+    display: flex;
+    justify-self: center;
+}
+
+h2,h3,h4,strong{
+    display: flex;
+    justify-self: center;
+    margin-bottom: 5px;
+    color: blue;
+}
+
+p{
+    letter-spacing: normal;
+    line-height: 1.5;
+    justify-self: center;
+}
+
+li{
+    margin: 3px;
+    display: flex;
+    justify-content: center;
+}
+
+a{
+    font-size: large;
+    margin-left: 5px;
+}
